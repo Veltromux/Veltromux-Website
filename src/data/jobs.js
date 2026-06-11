@@ -1,0 +1,86 @@
+export const jobListings = [
+  {
+    id: 1,
+    title: "Senior Full Stack Engineer",
+    department: "Engineering",
+    location: "Remote / New York",
+    type: "Full-time",
+    description: "Build scalable, high-performance web applications and APIs for Fortune 500 clients.",
+    requirements: ["5+ years React/Node.js", "Cloud experience (AWS/GCP)", "Microservices architecture"],
+  },
+  {
+    id: 2,
+    title: "Enterprise Account Executive",
+    department: "Sales",
+    location: "London, UK / Remote",
+    type: "Full-time",
+    description: "Drive enterprise sales cycles, manage C-level relationships, and close 7-figure deals.",
+    requirements: ["5+ years enterprise SaaS sales", "Consultative selling skills", "CRM proficiency"],
+  },
+  {
+    id: 3,
+    title: "Senior Product Designer",
+    department: "Design",
+    location: "Remote",
+    type: "Full-time",
+    description: "Lead the design of complex enterprise products with a focus on clarity, usability, and delight.",
+    requirements: ["4+ years product design", "Figma expert", "Enterprise UX experience"],
+  },
+  {
+    id: 4,
+    title: "AI Solutions Architect",
+    department: "Engineering",
+    location: "Singapore / Remote",
+    type: "Full-time",
+    description: "Architect and deploy enterprise AI/ML solutions using LLMs, computer vision, and predictive analytics.",
+    requirements: ["ML/LLM deployment experience", "Python & cloud ML services", "Client-facing skills"],
+  },
+  {
+    id: 5,
+    title: "DevOps & Infrastructure Lead",
+    department: "Engineering",
+    location: "Remote",
+    type: "Full-time",
+    description: "Own CI/CD pipelines, Kubernetes clusters, and cloud infrastructure across multi-cloud environments.",
+    requirements: ["Kubernetes & Docker", "Terraform / IaC", "SRE mindset"],
+  },
+];
+
+export const benefits = [
+  {
+    id: 1,
+    title: "Premium Health Insurance",
+    description: "Comprehensive medical, dental, and vision coverage for you and your dependents.",
+    icon: "FiHeart",
+  },
+  {
+    id: 2,
+    title: "Flexible Hours",
+    description: "Work when you're most productive. We measure outcomes, not hours at a desk.",
+    icon: "FiClock",
+  },
+  {
+    id: 3,
+    title: "Dynamic Team Culture",
+    description: "Collaborate with world-class engineers, designers, and strategists from 20+ countries.",
+    icon: "FiUsers",
+  },
+  {
+    id: 4,
+    title: "Learning Budget",
+    description: "$3,000 annual learning stipend for courses, conferences, and certifications.",
+    icon: "FiBook",
+  },
+  {
+    id: 5,
+    title: "Modern Workspace",
+    description: "Top-of-the-line equipment and beautiful offices in New York, London, and Singapore.",
+    icon: "FiMonitor",
+  },
+  {
+    id: 6,
+    title: "Work Options",
+    description: "Remote-first culture with optional in-office collaboration for those who prefer it.",
+    icon: "FiGlobe",
+  },
+];

@@ -1,0 +1,83 @@
+export const solutions = [
+  {
+    id: 1,
+    image: "solution-01.jpg",
+    title: "Enterprise Resource Planning",
+    subtitle: "ERP Systems",
+    description: "Unified platforms that integrate finance, HR, supply chain, and operations for total visibility and control.",
+    features: ["Real-time dashboards", "Multi-department sync", "Automated workflows", "Custom reporting"],
+    category: "Enterprise",
+  },
+  {
+    id: 2,
+    image: "solution-02.jpg",
+    title: "High-Scale E-Commerce",
+    subtitle: "Commerce Platforms",
+    description: "Robust e-commerce solutions capable of handling millions of transactions with zero downtime.",
+    features: ["Payment gateway integration", "Inventory management", "AI-powered recommendations", "Analytics suite"],
+    category: "Commerce",
+  },
+  {
+    id: 3,
+    image: "solution-03.jpg",
+    title: "CRM Solutions",
+    subtitle: "Customer Management",
+    description: "Intelligent customer relationship platforms that drive retention, upsell, and lifetime value growth.",
+    features: ["Sales pipeline automation", "Customer 360 view", "Marketing integrations", "Predictive scoring"],
+    category: "CRM",
+  },
+  {
+    id: 4,
+    image: "solution-04.jpg",
+    title: "Smart Analytics",
+    subtitle: "Data Intelligence",
+    description: "Turn raw data into actionable insights with enterprise-grade BI platforms and custom dashboards.",
+    features: ["Real-time data streams", "Predictive models", "Custom dashboards", "Data warehouse"],
+    category: "Analytics",
+  },
+  {
+    id: 5,
+    image: "solution-05.jpg",
+    title: "Secure DevOps Pipeline",
+    subtitle: "DevSecOps",
+    description: "Fully automated CI/CD pipelines with built-in security gates, testing, and compliance checks.",
+    features: ["Automated testing", "Security scanning", "Container orchestration", "Blue-green deployments"],
+    category: "DevOps",
+  },
+  {
+    id: 6,
+    image: "solution-06.jpg",
+    title: "Collaboration Platforms",
+    subtitle: "Digital Workspace",
+    description: "Custom intranet and collaboration tools that keep distributed teams connected and productive.",
+    features: ["Document management", "Video conferencing", "Task automation", "SSO integration"],
+    category: "Workspace",
+  },
+];
+
+export const technicalFeatures = [
+  {
+    id: 1,
+    title: "Auto-Deployment",
+    description: "One-click CI/CD pipelines with zero-downtime rolling deployments.",
+    icon: "FiZap",
+  },
+  {
+    id: 2,
+    title: "High-State Reports",
+    description: "Real-time infrastructure health reporting and SLA dashboards.",
+    icon: "FiBarChart2",
+  },
+  {
+    id: 3,
+    title: "DDoS Mitigation",
+    description: "Always-on traffic scrubbing and edge protection at scale.",
+    icon: "FiShield",
+  },
+  {
+    id: 4,
+    title: "Load Balancer",
+    description: "Intelligent traffic distribution ensuring 99.99% uptime.",
+    icon: "FiActivity",
+  },
+];
