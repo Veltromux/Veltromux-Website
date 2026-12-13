@@ -1,0 +1,1202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Veltromux Private Limited | IT Services & Consulting</title>
+
+<meta name="description" content="Veltromux Private Limited provides software development, cloud and DevOps engineering, IT consulting, application hosting, and technology solutions.">
+
+<meta name="theme-color" content="#080d19">
+
+<style>
+  .brand img {
+    width: 180px;
+    height: 65px;
+    background: #ffffff;
+    padding: 2px 5px;
+    border-radius: 8px;
+    object-fit: contain;
+    display: block;
+}
+:root {
+  --bg:#080d19;
+  --surface:#101827;
+  --text:#f4f7fb;
+  --muted:#a7b3c5;
+  --line:rgba(190,208,235,.14);
+  --accent:#71e0c0;
+  --accent2:#82aaff;
+  --max:1160px;
+}
+
+* {box-sizing:border-box}
+
+html {scroll-behavior:smooth}
+
+body {
+  margin:0;
+  background:
+    radial-gradient(ellipse at 78% 4%,rgba(80,129,255,.15),transparent 34rem),
+    radial-gradient(ellipse at 8% 35%,rgba(65,218,178,.08),transparent 30rem),
+    var(--bg);
+  color:var(--text);
+  font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  line-height:1.6;
+}
+
+a {color:inherit;text-decoration:none}
+
+.container {
+  width:min(var(--max),calc(100% - 44px));
+  margin:auto;
+}
+
+.topbar {
+  position:sticky;
+  top:0;
+  z-index:20;
+  background:rgba(8,13,25,.88);
+  backdrop-filter:blur(18px);
+  border-bottom:1px solid var(--line);
+}
+
+.nav {
+  min-height:78px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
+}
+
+.brand {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  font-weight:800;
+  letter-spacing:.05em;
+  font-size:1.08rem;
+}
+
+.brand img {
+  width:48px;
+  height:48px;
+  object-fit:contain;
+}
+
+.nav-links {
+  display:flex;
+  align-items:center;
+  gap:29px;
+  color:var(--muted);
+  font-size:.92rem;
+}
+
+.nav-links a:hover,
+.footer-links a:hover {
+  color:var(--accent);
+}
+
+.btn {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+  padding:12px 20px;
+  border-radius:999px;
+  border:1px solid transparent;
+  font-weight:750;
+  font-size:.93rem;
+  transition:.2s;
+  cursor:pointer;
+}
+
+.btn:hover {transform:translateY(-2px)}
+
+.btn-primary {
+  background:var(--accent);
+  color:#07151a;
+}
+
+.btn-primary:hover {background:#91ecd2}
+
+.btn-secondary {
+  border-color:var(--line);
+  color:var(--text);
+  background:rgba(255,255,255,.025);
+}
+
+.menu-toggle {
+  display:none;
+  background:var(--surface);
+  color:white;
+  border:1px solid var(--line);
+  border-radius:10px;
+  padding:8px 12px;
+  font-size:1.1rem;
+}
+
+/* HERO */
+
+.hero {padding:105px 0 85px}
+
+.hero-grid {
+  display:grid;
+  grid-template-columns:1.08fr .92fr;
+  align-items:center;
+  gap:58px;
+}
+
+.eyebrow {
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  color:var(--accent);
+  font-size:.78rem;
+  font-weight:800;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+}
+
+.eyebrow::before {
+  content:"";
+  width:24px;
+  height:1px;
+  background:currentColor;
+}
+
+h1 {
+  margin:20px 0;
+  font-size:clamp(2.8rem,6vw,5.2rem);
+  line-height:1.04;
+  letter-spacing:-.055em;
+}
+
+.gradient-text {
+  background:linear-gradient(100deg,var(--accent),#a4c3ff);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}
+
+.hero-copy {
+  max-width:610px;
+  color:var(--muted);
+  font-size:1.12rem;
+}
+
+.hero-actions {
+  display:flex;
+  flex-wrap:wrap;
+  gap:13px;
+  margin-top:30px;
+}
+
+.trust-line {
+  display:flex;
+  flex-wrap:wrap;
+  gap:18px;
+  margin-top:34px;
+  color:#8190a7;
+  font-size:.83rem;
+}
+
+.trust-line span::before {
+  content:"✓";
+  color:var(--accent);
+  margin-right:8px;
+}
+
+/* HERO VISUAL */
+
+.visual {
+  position:relative;
+  min-height:440px;
+  padding:25px;
+  border:1px solid var(--line);
+  border-radius:28px;
+  overflow:hidden;
+  background:linear-gradient(145deg,rgba(20,34,54,.95),rgba(12,20,34,.86));
+  box-shadow:0 30px 90px rgba(0,0,0,.25);
+}
+
+.visual::before {
+  content:"";
+  position:absolute;
+  width:300px;
+  height:300px;
+  border-radius:50%;
+  background:rgba(113,224,192,.13);
+  filter:blur(55px);
+  right:-100px;
+  top:-90px;
+}
+
+.visual-top {
+  display:flex;
+  justify-content:space-between;
+  position:relative;
+  color:#91a0b5;
+  font-size:.78rem;
+}
+
+.dots {display:flex;gap:6px}
+
+.dots i {
+  width:7px;
+  height:7px;
+  background:#526176;
+  border-radius:50%;
+}
+
+.code-window {
+  position:relative;
+  margin-top:28px;
+  padding:23px;
+  border-radius:16px;
+  border:1px solid rgba(190,208,235,.12);
+  background:rgba(5,10,19,.72);
+  font: .85rem/2.05 monospace;
+  color:#9aabc1;
+}
+
+.green {color:var(--accent)}
+.blue {color:#9dbaff}
+.orange {color:#f3bd82}
+
+.status-card {
+  position:relative;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:15px;
+  margin-top:17px;
+  padding:17px 19px;
+  border:1px solid var(--line);
+  border-radius:15px;
+  background:rgba(255,255,255,.035);
+}
+
+.status-label {
+  color:#8797ad;
+  font-size:.76rem;
+}
+
+.status-value {font-weight:750}
+
+.status-pill {
+  color:var(--accent);
+  background:rgba(113,224,192,.1);
+  border:1px solid rgba(113,224,192,.2);
+  padding:5px 10px;
+  border-radius:99px;
+  font-size:.72rem;
+}
+
+/* COMMON SECTIONS */
+
+section {padding:88px 0}
+
+.section-head {
+  max-width:700px;
+  margin-bottom:38px;
+}
+
+.section-head h2 {
+  margin:13px 0;
+  font-size:clamp(2rem,4vw,3.25rem);
+  line-height:1.12;
+  letter-spacing:-.04em;
+}
+
+.section-head p {
+  color:var(--muted);
+  margin:0;
+  font-size:1.02rem;
+}
+
+/* SERVICES */
+
+.services-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:16px;
+}
+
+.service-card,
+.feature-card,
+.step-card {
+  padding:27px;
+  border:1px solid var(--line);
+  border-radius:20px;
+  background:linear-gradient(145deg,rgba(19,31,49,.88),rgba(13,21,35,.85));
+  transition:.22s;
+}
+
+.service-card:hover,
+.feature-card:hover,
+.step-card:hover {
+  transform:translateY(-5px);
+  border-color:rgba(113,224,192,.4);
+}
+
+.icon-box {
+  width:45px;
+  height:45px;
+  display:grid;
+  place-items:center;
+  border-radius:13px;
+  background:rgba(113,224,192,.1);
+  color:var(--accent);
+  font-size:1.25rem;
+}
+
+.service-card h3,
+.feature-card h3,
+.step-card h3 {
+  margin:20px 0 9px;
+  font-size:1.12rem;
+}
+
+.service-card p,
+.feature-card p,
+.step-card p {
+  margin:0;
+  color:var(--muted);
+  font-size:.93rem;
+}
+
+.service-card ul {
+  list-style:none;
+  padding:0;
+  margin:18px 0 0;
+  color:#aab8ca;
+  font-size:.85rem;
+}
+
+.service-card li {margin:7px 0}
+
+.service-card li::before {
+  content:"↗";
+  color:var(--accent);
+  margin-right:9px;
+}
+
+/* WHY US */
+
+.band {
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+  background:rgba(255,255,255,.018);
+}
+
+.split {
+  display:grid;
+  grid-template-columns:.9fr 1.1fr;
+  gap:70px;
+  align-items:center;
+}
+
+.split h2 {
+  margin:13px 0 18px;
+  font-size:clamp(2rem,4vw,3.2rem);
+  line-height:1.12;
+  letter-spacing:-.04em;
+}
+
+.split-copy {color:var(--muted)}
+
+.feature-list {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:13px;
+}
+
+.feature-card {padding:21px}
+
+.feature-card h3 {
+  margin:13px 0 5px;
+  font-size:1rem;
+}
+
+/* PROCESS */
+
+.process-grid {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:14px;
+}
+
+.step-number {
+  color:var(--accent);
+  font:800 .8rem monospace;
+  letter-spacing:.12em;
+}
+
+/* CTA */
+
+.cta-panel {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:30px;
+  padding:48px;
+  border-radius:26px;
+  border:1px solid rgba(113,224,192,.24);
+  background:
+    radial-gradient(ellipse at 90% 0%,rgba(130,170,255,.16),transparent 50%),
+    linear-gradient(120deg,rgba(24,48,59,.95),rgba(17,29,48,.96));
+}
+
+.cta-panel h2 {
+  margin:0 0 10px;
+  font-size:clamp(1.8rem,4vw,2.7rem);
+  letter-spacing:-.04em;
+}
+
+.cta-panel p {
+  margin:0;
+  color:var(--muted);
+  max-width:600px;
+}
+
+/* CONTACT */
+
+.contact-layout {
+  display:grid;
+  grid-template-columns:.8fr 1.2fr;
+  gap:50px;
+}
+
+.contact-info p {color:var(--muted)}
+
+.contact-details {
+  margin-top:28px;
+  padding:20px;
+  border:1px solid var(--line);
+  border-radius:15px;
+  background:rgba(255,255,255,.025);
+}
+
+.contact-details p {
+  font-size:.9rem;
+  line-height:1.8;
+  overflow-wrap:anywhere;
+}
+
+.contact-details strong {color:var(--text)}
+
+.contact-form {
+  display:grid;
+  gap:13px;
+}
+
+.field-row {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:13px;
+}
+
+input,textarea {
+  width:100%;
+  padding:14px 15px;
+  color:var(--text);
+  background:rgba(255,255,255,.035);
+  border:1px solid var(--line);
+  border-radius:12px;
+  outline:none;
+  font:inherit;
+}
+
+input:focus,textarea:focus {
+  border-color:rgba(113,224,192,.65);
+}
+
+textarea {
+  min-height:135px;
+  resize:vertical;
+}
+
+.form-note {
+  min-height:24px;
+  color:var(--accent);
+  font-size:.85rem;
+}
+
+/* FOOTER */
+
+footer {
+  border-top:1px solid var(--line);
+  padding:28px 0;
+  color:#8492a7;
+  font-size:.84rem;
+}
+
+.footer-inner {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+}
+
+.footer-links {
+  display:flex;
+  gap:20px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px) {
+  .hero-grid,.split,.contact-layout {
+    grid-template-columns:1fr;
+  }
+
+  .hero-grid {gap:38px}
+  .visual {min-height:390px}
+  .services-grid {grid-template-columns:repeat(2,1fr)}
+  .process-grid {grid-template-columns:repeat(2,1fr)}
+  .split {gap:35px}
+}
+
+@media(max-width:640px) {
+  .container {
+    width:min(100% - 32px,var(--max));
+  }
+
+  .nav {min-height:68px}
+
+  .brand img {
+    width:42px;
+    height:42px;
+  }
+
+  .menu-toggle {display:block}
+
+  .nav-links {
+    display:none;
+    position:absolute;
+    top:68px;
+    left:0;
+    right:0;
+    padding:18px 22px 22px;
+    background:#0b1321;
+    border-bottom:1px solid var(--line);
+    flex-direction:column;
+    align-items:stretch;
+    gap:17px;
+  }
+
+  .nav-links.open {display:flex}
+  .nav-links .btn {width:100%}
+
+  .hero {padding:72px 0 58px}
+  section {padding:65px 0}
+
+  h1 {font-size:clamp(2.65rem,13vw,4rem)}
+
+  .visual {
+    min-height:auto;
+    padding:17px;
+  }
+
+  .code-window {
+    padding:16px;
+    font-size:.72rem;
+  }
+
+  .services-grid,
+  .feature-list,
+  .process-grid,
+  .field-row {
+    grid-template-columns:1fr;
+  }
+
+  .cta-panel {
+    padding:30px 24px;
+    align-items:flex-start;
+    flex-direction:column;
+  }
+
+  .footer-inner {
+    align-items:flex-start;
+    flex-direction:column;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  html {scroll-behavior:auto}
+  *,*::before,*::after {
+    transition-duration:.01ms!important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header class="topbar">
+  <div class="container nav">
+
+    <a class="brand" href="#home">
+      <img src="logo.png" alt="Veltromux logo">
+      <span>VELTROMUX</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="Toggle navigation" aria-expanded="false">
+      ☰
+    </button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#services">Services</a>
+      <a href="#approach">Why Veltromux</a>
+      <a href="#process">Our Approach</a>
+      <a href="#contact" class="btn btn-secondary">Let's Talk ↗</a>
+    </nav>
+
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container hero-grid">
+
+    <div>
+      <div class="eyebrow">
+        Technology that moves business forward
+      </div>
+
+      <h1>
+        Build smarter.<br>
+        <span class="gradient-text">Move faster.</span>
+      </h1>
+
+      <p class="hero-copy">
+        Veltromux is an IT services and technology consulting
+        company helping businesses turn ideas into dependable
+        digital solutions — from software development to cloud
+        infrastructure and ongoing support.
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#contact">
+          Discuss Your Project ↗
+        </a>
+
+        <a class="btn btn-secondary" href="#services">
+          Explore Our Services
+        </a>
+      </div>
+
+      <div class="trust-line">
+        <span>Practical Engineering</span>
+        <span>Scalable Foundations</span>
+        <span>Long-term Partnership</span>
+      </div>
+    </div>
+
+    <div class="visual">
+
+      <div class="visual-top">
+        <span>VELTROMUX / DIGITAL SYSTEMS</span>
+        <span class="dots"><i></i><i></i><i></i></span>
+      </div>
+
+      <div class="code-window">
+        <div>
+          <span class="blue">const</span>
+          <span class="green">nextMove</span> = {
+        </div>
+        <div>&nbsp;&nbsp;strategy: <span class="orange">'clear'</span>,</div>
+        <div>&nbsp;&nbsp;engineering: <span class="orange">'reliable'</span>,</div>
+        <div>&nbsp;&nbsp;infrastructure: <span class="orange">'scalable'</span>,</div>
+        <div>&nbsp;&nbsp;partnership: <span class="orange">'long-term'</span></div>
+        <div>};</div>
+
+        <div style="margin-top:14px;color:#6e8098">
+          // Turning complex technology into progress.
+        </div>
+      </div>
+
+      <div class="status-card">
+        <div>
+          <div class="status-label">OUR FOCUS</div>
+          <div class="status-value">Technology with purpose</div>
+        </div>
+        <span class="status-pill">Built for what's next</span>
+      </div>
+
+      <div class="status-card">
+        <div>
+          <div class="status-label">FROM IDEA TO OPERATIONS</div>
+          <div class="status-value">Design · Build · Deploy · Support</div>
+        </div>
+        <span style="color:var(--accent);font-size:1.35rem">↗</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+
+    <div class="section-head">
+      <div class="eyebrow">What We Do</div>
+
+      <h2>
+        Technology services for every stage of your journey.
+      </h2>
+
+      <p>
+        Whether you are launching a new idea, improving an
+        existing platform, or strengthening your infrastructure,
+        we bring the right engineering capabilities together.
+      </p>
+    </div>
+
+    <div class="services-grid">
+
+      <article class="service-card">
+        <div class="icon-box">⌘</div>
+        <h3>Software & Web Development</h3>
+        <p>
+          Purpose-built web applications and digital experiences
+          designed around your business needs.
+        </p>
+        <ul>
+          <li>Websites and business portals</li>
+          <li>Custom web applications</li>
+          <li>API design and integration</li>
+          <li>Application modernization</li>
+        </ul>
+      </article>
+
+      <article class="service-card">
+        <div class="icon-box">☁</div>
+        <h3>Cloud & DevOps Engineering</h3>
+        <p>
+          Modern infrastructure and delivery workflows that
+          help teams release confidently and scale efficiently.
+        </p>
+        <ul>
+          <li>Cloud architecture and migration</li>
+          <li>CI/CD automation</li>
+          <li>Docker and Kubernetes</li>
+          <li>Infrastructure as Code</li>
+        </ul>
+      </article>
+
+      <article class="service-card">
+        <div class="icon-box">◈</div>
+        <h3>IT Consulting</h3>
+        <p>
+          Clear technical direction to help you make informed
+          decisions and get more from your technology.
+        </p>
+        <ul>
+          <li>Technology strategy</li>
+          <li>Architecture reviews</li>
+          <li>Cloud and cost assessment</li>
+          <li>Technical planning</li>
+        </ul>
+      </article>
+
+      <article class="service-card">
+        <div class="icon-box">◎</div>
+        <h3>QA & Software Testing</h3>
+        <p>
+          Quality practices that help identify issues early
+          and improve application reliability.
+        </p>
+        <ul>
+          <li>Functional testing</li>
+          <li>API testing</li>
+          <li>Test planning and documentation</li>
+          <li>Release validation</li>
+        </ul>
+      </article>
+
+      <article class="service-card">
+        <div class="icon-box">↗</div>
+        <h3>Hosting & Managed Support</h3>
+        <p>
+          Practical deployment, maintenance, and operational
+          support to keep your digital services running.
+        </p>
+        <ul>
+          <li>Application deployment</li>
+          <li>Monitoring and maintenance</li>
+          <li>Performance improvements</li>
+          <li>Ongoing technical support</li>
+        </ul>
+      </article>
+
+      <article class="service-card">
+        <div class="icon-box">✳</div>
+        <h3>Digital Products & SaaS</h3>
+        <p>
+          From product discovery to implementation, build
+          useful digital products that can evolve with users.
+        </p>
+        <ul>
+          <li>Product development</li>
+          <li>MVP planning and delivery</li>
+          <li>SaaS application engineering</li>
+          <li>Feature development</li>
+        </ul>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- WHY VELTROMUX -->
+<section class="band" id="approach">
+  <div class="container split">
+
+    <div>
+      <div class="eyebrow">Why Veltromux</div>
+
+      <h2>
+        Good technology starts with understanding your business.
+      </h2>
+
+      <p class="split-copy">
+        We believe technology should solve real problems, not
+        add unnecessary complexity. Our approach combines
+        thoughtful consulting with hands-on engineering, so
+        the solution fits your goals today and can grow tomorrow.
+      </p>
+
+      <a class="btn btn-primary" href="#contact"
+        style="margin-top:18px">
+        Work With Us ↗
+      </a>
+    </div>
+
+    <div class="feature-list">
+
+      <article class="feature-card">
+        <div class="icon-box">◎</div>
+        <h3>Business-first Thinking</h3>
+        <p>
+          We start with your goals, users, and constraints
+          before choosing the technology.
+        </p>
+      </article>
+
+      <article class="feature-card">
+        <div class="icon-box">⌁</div>
+        <h3>End-to-end Capability</h3>
+        <p>
+          One partner across planning, development,
+          deployment, and ongoing improvement.
+        </p>
+      </article>
+
+      <article class="feature-card">
+        <div class="icon-box">◇</div>
+        <h3>Built to Scale</h3>
+        <p>
+          Maintainable solutions and sound foundations
+          designed for future growth.
+        </p>
+      </article>
+
+      <article class="feature-card">
+        <div class="icon-box">↻</div>
+        <h3>Continuous Improvement</h3>
+        <p>
+          We work collaboratively, communicate clearly,
+          and improve as your needs evolve.
+        </p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- OUR PROCESS -->
+<section id="process">
+  <div class="container">
+
+    <div class="section-head">
+      <div class="eyebrow">How We Work</div>
+
+      <h2>A clear path from challenge to solution.</h2>
+
+      <p>
+        Structured enough to keep projects moving,
+        flexible enough to fit the way your business works.
+      </p>
+    </div>
+
+    <div class="process-grid">
+
+      <article class="step-card">
+        <div class="step-number">01 / DISCOVER</div>
+        <h3>Understand</h3>
+        <p>
+          We learn about your objectives, current setup,
+          users, and technical requirements.
+        </p>
+      </article>
+
+      <article class="step-card">
+        <div class="step-number">02 / PLAN</div>
+        <h3>Shape the Solution</h3>
+        <p>
+          We define a practical scope, recommend an approach,
+          and align on priorities.
+        </p>
+      </article>
+
+      <article class="step-card">
+        <div class="step-number">03 / DELIVER</div>
+        <h3>Build & Launch</h3>
+        <p>
+          We develop, test, and deploy in clear stages,
+          keeping you informed along the way.
+        </p>
+      </article>
+
+      <article class="step-card">
+        <div class="step-number">04 / IMPROVE</div>
+        <h3>Support & Evolve</h3>
+        <p>
+          We help maintain, optimize, and extend your
+          solution as your business grows.
+        </p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="container">
+  <div class="cta-panel">
+
+    <div>
+      <h2>Have a challenge worth solving?</h2>
+      <p>
+        Tell us where you want to go. Let's explore how the
+        right technology and engineering approach can help
+        you get there.
+      </p>
+    </div>
+
+    <a class="btn btn-primary" href="#contact">
+      Start a Conversation ↗
+    </a>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container contact-layout">
+
+    <div class="contact-info">
+
+      <div class="eyebrow">Get In Touch</div>
+
+      <h2 style="font-size:clamp(2rem,4vw,3rem);line-height:1.1;letter-spacing:-.04em">
+        Let's build something meaningful.
+      </h2>
+
+      <p>
+        Share a little about your project, business challenge,
+        or technology goals. Let's start a conversation.
+      </p>
+
+      <div class="contact-details">
+
+        <p>
+          <strong>VELTROMUX PRIVATE LIMITED</strong>
+        </p>
+
+        <p>
+          <strong>Registered Office Address</strong><br>
+          SR NO 43 43, Privet Drive,<br>
+          E-Commercial, Baner Gaon,<br>
+          Haveli, Pune – 411045,<br>
+          Maharashtra, India.
+        </p>
+
+        <p>
+          <strong>Business</strong><br>
+          IT Services · Software Products · Technology Consulting
+        </p>
+
+        <p>
+          <strong>Website</strong><br>
+          <a href="https://veltromux.com" target="_blank" rel="noopener">
+            www.veltromux.com
+          </a>
+        </p>
+
+      </div>
+    </div>
+
+    <!-- CONTACT FORM -->
+    <form class="contact-form" id="contactForm">
+
+      <div class="field-row">
+        <input
+          type="text"
+          id="name"
+          placeholder="Your name"
+          aria-label="Your name"
+          required
+        >
+
+        <input
+          type="email"
+          id="email"
+          placeholder="Work email"
+          aria-label="Work email"
+          required
+        >
+      </div>
+
+      <input
+        type="text"
+        id="company"
+        placeholder="Company (optional)"
+        aria-label="Company"
+      >
+
+      <textarea
+        id="message"
+        placeholder="Tell us what you're looking to build or improve..."
+        aria-label="Your message"
+        required
+      ></textarea>
+
+      <div>
+        <button class="btn btn-primary" type="submit">
+          Send an Enquiry ↗
+        </button>
+      </div>
+
+      <div class="form-note" id="formNote" role="status">
+        Your email application will open with the enquiry prepared.
+      </div>
+
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container footer-inner">
+
+    <a class="brand" href="#home">
+      <img src="logo.png" alt="Veltromux logo">
+      <span>VELTROMUX</span>
+    </a>
+
+    <span>
+      © <span id="year"></span>
+      Veltromux Private Limited. All rights reserved.
+    </span>
+
+    <div class="footer-links">
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+  </div>
+</footer>
+
+<!-- JAVASCRIPT -->
+<script>
+
+// MOBILE NAVIGATION
+
+const menuToggle = document.getElementById('menuToggle');
+const navLinks = document.getElementById('navLinks');
+
+menuToggle.addEventListener('click', () => {
+
+  const isOpen = navLinks.classList.toggle('open');
+
+  menuToggle.setAttribute(
+    'aria-expanded',
+    String(isOpen)
+  );
+
+  menuToggle.textContent = isOpen ? '✕' : '☰';
+
+});
+
+// CLOSE MOBILE MENU AFTER CLICKING LINKS
+
+navLinks.querySelectorAll('a').forEach(link => {
+
+  link.addEventListener('click', () => {
+
+    navLinks.classList.remove('open');
+
+    menuToggle.setAttribute('aria-expanded', 'false');
+
+    menuToggle.textContent = '☰';
+
+  });
+
+});
+
+// DYNAMIC COPYRIGHT YEAR
+
+document.getElementById('year').textContent =
+  new Date().getFullYear();
+
+
+// CONTACT FORM
+
+document.getElementById('contactForm')
+.addEventListener('submit', event => {
+
+  event.preventDefault();
+
+  // REPLACE WITH YOUR ACTUAL COMPANY EMAIL
+  const recipient = 'YOUR_EMAIL@veltromux.com';
+
+  const name = document.getElementById('name').value.trim();
+  const email = document.getElementById('email').value.trim();
+  const company = document.getElementById('company').value.trim();
+  const message = document.getElementById('message').value.trim();
+
+  const subject = encodeURIComponent(
+    'New Website Enquiry from ' + name
+  );
+
+  const body = encodeURIComponent(
+    'Name: ' + name +
+    '\nEmail: ' + email +
+    '\nCompany: ' + (company || 'Not provided') +
+    '\n\nMessage:\n' + message
+  );
+
+  document.getElementById('formNote').textContent =
+    'Opening your email application. Please review and send your enquiry.';
+
+  window.location.href =
+    `mailto:${recipient}?subject=${subject}&body=${body}`;
+
+});
+
+</script>
+
+</body>
+</html>
